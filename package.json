@@ -1,0 +1,7 @@
+{
+  "name": "torneo-pickleball-open-marratxi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de inscripciones, cuadros y resultados del I Torneo de Pickleball Open Marratxí",
+  "engines": { "node": ">=18" }
+}

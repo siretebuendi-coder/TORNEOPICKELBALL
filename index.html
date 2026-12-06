@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Torneo de Pickleball · Open Marratxí</title><style>
+:root{--d:#06231f;--l:#d7ff3f;--c:#ff5a3c;--w:#f6f7ef}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--d);color:var(--w);line-height:1.5;overflow-x:clip}
+.demo{background:var(--c);color:#1a0500;text-align:center;font-weight:700;padding:8px 14px;font-size:14px}
+nav{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:#06231fee}
+nav b{letter-spacing:1px}.btn{display:inline-block;background:var(--l);color:var(--d);border:0;border-radius:99px;padding:13px 26px;font:800 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px #d7ff3f55}.btn.g{background:transparent;color:var(--w);border:2px solid #ffffff66}
+header{position:relative;overflow:hidden;padding:80px 5vw 90px;background:radial-gradient(circle at 80% 20%,#17695c,var(--d) 65%)}
+h1{font-size:clamp(44px,9vw,110px);line-height:.95;text-transform:uppercase;font-weight:900;letter-spacing:-2px}h1 span{color:var(--l);display:block}
+header p{max-width:520px;font-size:19px;margin:22px 0 28px}.tag{display:inline-block;border:1px solid var(--l);color:var(--l);border-radius:99px;padding:5px 14px;margin-bottom:20px;font-weight:700;font-size:13px}
+.fly{position:absolute;right:8vw;top:90px;width:clamp(80px,18vw,230px);animation:b 2.6s ease-in-out infinite}
+@keyframes b{50%{transform:translateY(60px) rotate(160deg)}}
+.row{display:flex;gap:12px;flex-wrap:wrap}.mar{max-width:100%;background:var(--l);color:var(--d);overflow:hidden;white-space:nowrap;font-weight:900;padding:12px 0;transform:rotate(-1.2deg) scale(1.02)}
+.mar div{display:inline-block;animation:m 22s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+section{padding:70px 5vw;max-width:1150px;margin:auto}h2{font-size:clamp(30px,5vw,48px);margin-bottom:26px;line-height:1.1}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#0e3a33;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px)}.card b{display:block;font-size:20px;color:var(--l);margin-bottom:6px}
+figure{border-radius:20px;overflow:hidden;position:relative;height:270px}figure svg,figure img{width:100%;height:100%;object-fit:cover;transition:.4s}figure:hover svg{transform:scale(1.07)}
+figcaption{position:absolute;left:14px;bottom:12px;background:#000b;padding:6px 14px;border-radius:99px;font-weight:700}
+.tl div{display:flex;gap:20px;padding:15px 0;border-bottom:1px solid #ffffff22}.tl b{color:var(--l);min-width:70px}
+form{background:var(--w);color:var(--d);border-radius:26px;padding:clamp(20px,4vw,42px)}
+.bar{height:8px;background:#06231f22;border-radius:9px;margin-bottom:26px}.bar i{display:block;height:100%;background:var(--c);border-radius:9px;width:33%;transition:.3s}
+.step{display:none}.step.on{display:block;animation:f .4s}@keyframes f{from{opacity:0;transform:translateY(12px)}}
+h3{font-size:23px;margin-bottom:16px}label{display:block;font-weight:700;font-size:14px;margin-bottom:12px}
+input,select{width:100%;margin-top:5px;padding:12px;border:2px solid #06231f22;border-radius:11px;font-size:16px;background:#fff;color:var(--d)}
+.slots{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));margin:16px 0}
+.slot{border:2px solid #06231f22;background:#fff;color:var(--d);border-radius:14px;padding:13px;cursor:pointer;font:700 16px system-ui}
+.slot small{display:block;font-weight:600;font-size:12px}.slot[data-s="1"]{background:#c9f45a;border-color:#4f7d00}.slot[data-s="2"]{background:#ffd0c7;border-color:#c22b10}
+form .btn{background:var(--d);color:var(--l);margin:8px 8px 0 0}form .btn.g{background:transparent;color:var(--d);border-color:#06231f55}
+.err{color:#b3200a;font-weight:700;min-height:22px;margin-top:8px}.ticket{border:3px dashed var(--d);border-radius:18px;padding:22px;margin-bottom:12px;overflow-wrap:anywhere}
+footer{text-align:center;padding:40px 5vw;opacity:.75;font-size:14px}
+@media(max-width:650px){.fly{top:8px;right:5vw;width:55px}header{padding-top:100px}nav b{font-size:13px}nav .btn{padding:9px 16px}}
+
+.nl{display:flex;gap:22px;align-items:center}.nl a:not(.btn){color:var(--w);text-decoration:none;font-weight:700}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tabs button{background:#0e3a33;color:var(--w);border:2px solid transparent;border-radius:99px;padding:10px 20px;font:700 15px inherit;font-family:inherit;cursor:pointer}.tabs button.on{background:var(--l);color:var(--d)}
+.lock{opacity:.75;margin-bottom:18px;font-size:14px}
+.gg{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.gc{background:#0e3a33;border-radius:20px;padding:20px}.gc h3{color:var(--l);margin-bottom:10px}
+table.st{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:6px}table.st th{text-align:center;opacity:.6;font-weight:600;padding:4px}table.st td{padding:6px 4px;text-align:center;border-top:1px solid #ffffff1a}table.st td:first-child,table.st th:first-child{text-align:left}table.st tr.q td:first-child{color:var(--l);font-weight:700}
+.mc{background:#06231f;border:1px solid #ffffff22;border-radius:14px;padding:12px;margin-top:10px}.mh{display:flex;justify-content:space-between;gap:8px;font-size:12px;opacity:.7;margin-bottom:6px}
+.tm{display:flex;justify-content:space-between;gap:10px;padding:4px 0}.tm.w span,.tm.w b{color:var(--l);font-weight:800}.tm.tbd span{opacity:.5;font-style:italic}
+.edit{margin-top:8px;background:transparent;color:var(--l);border:1px solid var(--l);border-radius:99px;padding:6px 14px;font:700 13px inherit;font-family:inherit;cursor:pointer}.edit:hover{background:#d7ff3f22}.hint{margin-top:8px;font-size:12px;opacity:.5}
+.ko{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:start}.ko h3{color:var(--l)}
+.msg{background:#0e3a33;border-radius:18px;padding:20px;margin-bottom:14px}.msg b{color:var(--l)}
+.pick{max-width:420px;margin-bottom:18px;background:#fff;color:var(--d)}
+dialog{border:0;border-radius:22px;padding:26px;max-width:min(94vw,520px);width:100%;background:var(--w);color:var(--d)}dialog::backdrop{background:#000a}dialog.wide{max-width:min(96vw,1100px)}
+dialog h3{margin-bottom:6px}dialog .sc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}dialog .btn{background:var(--d);color:var(--l);margin:8px 8px 0 0}dialog .btn.g{background:transparent;color:var(--d);border-color:#06231f55}dialog p{margin:6px 0}
+.tw{overflow:auto;max-height:50vh;margin:12px 0;border:1px solid #06231f22;border-radius:10px}table.ad{border-collapse:collapse;font-size:13px;min-width:820px;width:100%}table.ad th,table.ad td{padding:7px 9px;border-bottom:1px solid #06231f22;text-align:left;vertical-align:top}table.ad th{background:#06231f11;position:sticky;top:0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:600}.chk input{width:auto;margin-top:4px}.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+table.st tr.free td{opacity:.4;font-style:italic}.hint2{font-size:13px;opacity:.7;margin:4px 0 10px}.sg{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.sg h4{margin-bottom:6px}.sg select{margin:0 0 6px;padding:8px;font-size:14px}
+@media(max-width:650px){.nl a:not(.btn){display:none}}
+</style></head><body>
+<div class="demo" id="demoBar" hidden></div>
+<nav><b>PICKLEBALL · OPEN MARRATXÍ</b><div class="nl"><a href="#programa">Torneo</a><a href="#cuadros">Cuadros</a><a class="btn" href="#inscripcion">Inscribirme</a></div></nav>
+<header><svg class="fly" viewBox="0 0 100 100" aria-hidden="true"><g class=""><circle cx="50" cy="50" r="48" fill="#d7ff3f"/><circle cx="50" cy="50" r="6.24" fill="#7d9a00"/><circle cx="23.599999999999998" cy="45.2" r="6.24" fill="#7d9a00"/><circle cx="76.4" cy="54.8" r="6.24" fill="#7d9a00"/><circle cx="40.4" cy="23.599999999999998" r="6.24" fill="#7d9a00"/><circle cx="62.0" cy="74.96000000000001" r="6.24" fill="#7d9a00"/><circle cx="69.2" cy="28.4" r="6.24" fill="#7d9a00"/><circle cx="30.799999999999997" cy="71.6" r="6.24" fill="#7d9a00"/></g></svg>
+<div class="tag">MARRATXÍ, MALLORCA · FECHA POR CONFIRMAR</div>
+<h1>I Torneo de<span>Pickleball</span>Open Marratxí</h1>
+<p>Coge a tu pareja y ven a probar el deporte de raqueta que engancha desde el primer punto. Todos los niveles son bienvenidos.</p>
+<div class="row"><a class="btn" href="#inscripcion">Apuntar a mi pareja →</a><a class="btn g" href="#cuadros">Ver cuadros y resultados</a></div></header>
+<div class="mar"><div>DOBLES MASCULINO ● DOBLES FEMENINO ● MIXTO ● INICIACIÓN ● MÚSICA ● SORTEOS ● DOBLES MASCULINO ● DOBLES FEMENINO ● MIXTO ● INICIACIÓN ● MÚSICA ● SORTEOS ● DOBLES MASCULINO ● DOBLES FEMENINO ● MIXTO ● INICIACIÓN ● MÚSICA ● SORTEOS ● DOBLES MASCULINO ● DOBLES FEMENINO ● MIXTO ● INICIACIÓN ● MÚSICA ● SORTEOS ● </div></div>
+<section id="deporte"><h2>Fácil de aprender,<br>difícil de dejar</h2><div class="grid">
+<figure><svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de una jugadora golpeando la bola"><rect width="100%" height="100%" fill="#ffb26b"/><circle cx="320" cy="70" r="38" fill="#ffe3a3"/><path d="M-20 280 L80 150 H320 L420 280Z" fill="#1f6f8b" stroke="#fff" stroke-width="3"/><path d="M200 150V280" stroke="#fff" stroke-width="3"/><path d="M45 196H355" stroke="#fff" stroke-width="7" stroke-dasharray="3 3"/><g transform="translate(110,160) scale(0.95,0.95)" stroke-linecap="round" fill="none">
+<path d="M0 0 L-22 55 L-34 105 M0 0 L26 50 L28 105" stroke="#0b2b2a" stroke-width="15"/>
+<path d="M0 4 L8 -62" stroke="#ff5a3c" stroke-width="30"/>
+<path d="M8 -52 L48 -34 L72 -55 M6 -50 L-32 -30 L-44 -4" stroke="#e8b48f" stroke-width="10"/>
+<circle cx="14" cy="-95" r="18" fill="#e8b48f"/>
+<g transform="translate(86,-72) rotate(38)"><rect x="-17" y="-28" width="34" height="44" rx="13" fill="#0b2b2a" stroke="#fff" stroke-width="3"/><path d="M0 18V34" stroke="#0b2b2a" stroke-width="8"/></g></g><g class=""><circle cx="250" cy="80" r="16" fill="#d7ff3f"/><circle cx="250" cy="80" r="2.08" fill="#7d9a00"/><circle cx="241.2" cy="78.4" r="2.08" fill="#7d9a00"/><circle cx="258.8" cy="81.6" r="2.08" fill="#7d9a00"/><circle cx="246.8" cy="71.2" r="2.08" fill="#7d9a00"/><circle cx="254.0" cy="88.32" r="2.08" fill="#7d9a00"/><circle cx="256.4" cy="72.8" r="2.08" fill="#7d9a00"/><circle cx="243.6" cy="87.2" r="2.08" fill="#7d9a00"/></g></svg><figcaption>Siente el golpe</figcaption></figure><figure><svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de un peloteo entre dos jugadores"><rect width="100%" height="100%" fill="#0f4c46"/><path d="M-20 280 L80 150 H320 L420 280Z" fill="#1f6f8b" stroke="#fff" stroke-width="3"/><path d="M200 150V280" stroke="#fff" stroke-width="3"/><path d="M45 196H355" stroke="#fff" stroke-width="7" stroke-dasharray="3 3"/><g transform="translate(95,165) scale(0.85,0.85)" stroke-linecap="round" fill="none">
+<path d="M0 0 L-22 55 L-34 105 M0 0 L26 50 L28 105" stroke="#0b2b2a" stroke-width="15"/>
+<path d="M0 4 L8 -62" stroke="#d7ff3f" stroke-width="30"/>
+<path d="M8 -52 L48 -34 L72 -55 M6 -50 L-32 -30 L-44 -4" stroke="#e8b48f" stroke-width="10"/>
+<circle cx="14" cy="-95" r="18" fill="#e8b48f"/>
+<g transform="translate(86,-72) rotate(38)"><rect x="-17" y="-28" width="34" height="44" rx="13" fill="#0b2b2a" stroke="#fff" stroke-width="3"/><path d="M0 18V34" stroke="#0b2b2a" stroke-width="8"/></g></g><g transform="translate(305,165) scale(-0.85,0.85)" stroke-linecap="round" fill="none">
+<path d="M0 0 L-22 55 L-34 105 M0 0 L26 50 L28 105" stroke="#0b2b2a" stroke-width="15"/>
+<path d="M0 4 L8 -62" stroke="#ff5a3c" stroke-width="30"/>
+<path d="M8 -52 L48 -34 L72 -55 M6 -50 L-32 -30 L-44 -4" stroke="#e8b48f" stroke-width="10"/>
+<circle cx="14" cy="-95" r="18" fill="#e8b48f"/>
+<g transform="translate(86,-72) rotate(38)"><rect x="-17" y="-28" width="34" height="44" rx="13" fill="#0b2b2a" stroke="#fff" stroke-width="3"/><path d="M0 18V34" stroke="#0b2b2a" stroke-width="8"/></g></g><g class=""><circle cx="200" cy="90" r="13" fill="#d7ff3f"/><circle cx="200" cy="90" r="1.69" fill="#7d9a00"/><circle cx="192.85" cy="88.7" r="1.69" fill="#7d9a00"/><circle cx="207.15" cy="91.3" r="1.69" fill="#7d9a00"/><circle cx="197.4" cy="82.85" r="1.69" fill="#7d9a00"/><circle cx="203.25" cy="96.76" r="1.69" fill="#7d9a00"/><circle cx="205.2" cy="84.15" r="1.69" fill="#7d9a00"/><circle cx="194.8" cy="95.85" r="1.69" fill="#7d9a00"/></g></svg><figcaption>Juega en pareja</figcaption></figure><figure><svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de pala y bola de pickleball"><rect width="100%" height="100%" fill="#243b6b"/><g transform="rotate(-24 165 140)"><rect x="105" y="30" width="120" height="160" rx="48" fill="#ff5a3c" stroke="#fff" stroke-width="6"/><rect x="150" y="188" width="30" height="75" rx="9" fill="#111"/></g><g class=""><circle cx="285" cy="175" r="48" fill="#d7ff3f"/><circle cx="285" cy="175" r="6.24" fill="#7d9a00"/><circle cx="258.6" cy="170.2" r="6.24" fill="#7d9a00"/><circle cx="311.4" cy="179.8" r="6.24" fill="#7d9a00"/><circle cx="275.4" cy="148.6" r="6.24" fill="#7d9a00"/><circle cx="297.0" cy="199.96" r="6.24" fill="#7d9a00"/><circle cx="304.2" cy="153.4" r="6.24" fill="#7d9a00"/><circle cx="265.8" cy="196.6" r="6.24" fill="#7d9a00"/></g></svg><figcaption>Pala y bola</figcaption></figure></div>
+<div class="grid" style="margin-top:18px"><div class="card"><b>Mezcla de raquetas</b>Combina elementos del tenis, el pádel y el bádminton.</div><div class="card"><b>Para todos</b>Pista pequeña y reglas sencillas: puedes jugar el primer día.</div><div class="card"><b>Muy social</b>Partidos dinámicos y mucho ambiente dentro y fuera de la pista.</div></div></section>
+<section id="programa"><h2>Cómo se juega</h2>
+<div class="grid"><div class="card"><b>1. Fase de grupos</b>12 parejas en 4 grupos de 3. Todas juegan contra todas del grupo: 2 partidos seguros por pareja.</div><div class="card"><b>2. Cuartos de final</b>Pasan las 2 mejores de cada grupo (por victorias y diferencia de puntos).</div><div class="card"><b>3. Semifinales y final</b>Eliminatoria directa hasta coronar a la pareja campeona.</div></div>
+<div class="tl" id="tl" style="margin-top:22px"></div><p style="margin-top:12px;opacity:.7" id="tlNote"></p></section>
+<section id="inscripcion"><h2>Inscribe a tu pareja</h2><form id="f" novalidate><div class="bar"><i id="bar"></i></div>
+<div class="step on"><h3>1. Vuestros datos</h3><div class="grid"><div><label>Jugador/a 1: nombre y apellidos<input id="n1" maxlength="80"></label><label>Teléfono<input id="t1" type="tel" maxlength="30"></label><label>Correo<input id="e1" type="email" maxlength="120"></label></div>
+<div><label>Jugador/a 2: nombre y apellidos<input id="n2" maxlength="80"></label><label>Categoría<select id="cat"><option>Dobles masculino</option><option>Dobles femenino</option><option>Dobles mixto</option></select></label><label>Nivel<select id="niv"><option>Iniciación</option><option>Intermedio</option><option>Avanzado</option></select></label></div></div>
+<div class="hp" aria-hidden="true"><label>No rellenar<input id="web" tabindex="-1" autocomplete="off"></label></div>
+<button type="button" class="btn" id="b1">Elegir horarios →</button></div>
+<div class="step"><h3>2. ¿Cuándo os va bien?</h3><p>Pulsad cada franja para cambiar: <b>sin marcar → nos va bien → nos va mal</b>.</p><div class="slots" id="slots"></div>
+<button type="button" class="btn g" id="back1">← Volver</button><button type="button" class="btn" id="b2">Ver resumen →</button></div>
+<div class="step"><h3 id="ht">3. Revisad y confirmad</h3><div class="ticket" id="sum"></div>
+<label class="chk" id="consRow"><input type="checkbox" id="cons"><span>Acepto que mis datos (nombre, teléfono y correo) se usen solo para organizar el torneo y contactar conmigo.</span></label>
+<button type="button" class="btn g" id="bk">← Cambiar</button><button type="button" class="btn" id="ok">Confirmar inscripción</button></div>
+<div class="err" id="err" role="alert"></div></form></section>
+<section id="cuadros"><h2>Cuadros y resultados</h2>
+<div class="tabs" id="tabs"><button data-v="grupos" class="on">Fase de grupos</button><button data-v="elim">Eliminatorias</button><button data-v="mia">Mi pareja</button></div>
+<p class="lock">🔒 Cualquiera puede ver el cuadro. Para anotar un resultado hace falta la contraseña que os da la organización.</p>
+<div id="view"></div></section>
+<footer>Propuesta preparada para Open Marratxí. Ilustraciones y horarios orientativos.<br><a href="#" id="admLink" style="color:inherit">Zona organizador</a></footer>
+
+<dialog id="dScore"><h3 id="sTitle"></h3><p id="sSub" style="opacity:.7"></p>
+<div class="sc"><label><span id="sa"></span><input id="inA" type="number" min="0" max="99" inputmode="numeric"></label><label><span id="sb"></span><input id="inB" type="number" min="0" max="99" inputmode="numeric"></label></div>
+<label>Contraseña de resultados<input id="pw" type="password" autocomplete="off"></label><div class="err" id="sErr" role="alert"></div>
+<button type="button" class="btn" id="sSave">Guardar resultado</button><button type="button" class="btn g" id="sCancel">Cancelar</button></dialog>
+
+<dialog id="dRes"><h3 id="rTitle">Resultado guardado</h3><div id="rBody"></div><button type="button" class="btn" id="rOk">Entendido</button></dialog>
+
+<dialog id="dAdmin" class="wide"><h3>Zona organizador</h3>
+<div id="admLogin"><label>Contraseña de organizador<input id="apw" type="password" autocomplete="off"></label><div class="err" id="aErr" role="alert"></div><button type="button" class="btn" id="aGo">Entrar</button><button type="button" class="btn g" id="aClose1">Cerrar</button></div>
+<div id="admMain" hidden><p id="aInfo"></p><h4 style="margin-top:12px">Cuadro</h4><p class="hint2">Las parejas entran solas en la primera plaza libre al inscribirse. Para cambiarlas, elige otra pareja en una plaza (si ya estaba colocada, se intercambian).</p><div id="aSlots" class="sg"></div><h4 style="margin-top:14px">Inscripciones</h4><div class="tw"><table class="ad" id="aTable"></table></div><div id="aMsg" class="err" role="alert"></div>
+<button type="button" class="btn" id="aCsv">Descargar CSV</button><button type="button" class="btn" id="aFill">Rellenar plazas libres</button><button type="button" class="btn g" id="aDraw">Sortear al azar</button><button type="button" class="btn g" id="aRes">Borrar resultados</button><button type="button" class="btn g" id="aBr">Vaciar cuadro</button><button type="button" class="btn g" id="aClose2">Cerrar</button></div></dialog>
+<script src="tournament.js"></script><script src="app.js"></script></body></html>
